@@ -14,7 +14,7 @@ deploy and monitoring.
 
 - 🤖 AI agents & custom MCP servers — orchestration, tool design, deployment
 - 💸 Agentic payments — x402 (USDC/USDT), MPP (Tempo, EVM, Stripe, Lightning, Solana, Stellar...)
-- 🖥️ Premium web — Next.js / React / TypeScript, animation-heavy, Lighthouse 90+
+- 🖥️ Premium web & dashboards — Next.js / React / TypeScript, animation-heavy, Lighthouse 90+
 - 🐳 DevOps — Docker, nginx, CI/CD, server hardening, self-hosted infra
 - 🐍 Python automation — scripts, parsers, checkers, bot integrations
 - 🔍 AEO / GEO — answer- & generative-engine optimization for content
